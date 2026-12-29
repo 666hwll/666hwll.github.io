@@ -1,1 +1,191 @@
+/* ---------- Farben und Schrift ---------- */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --text: #1d2321;
+  --muted: #5c6662;
+  --line: #dde3e0;
+  --accent: #0b6b4b; /* Lötstopplack-Grün */
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+}
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151917;
+    --text: #e3e8e5;
+    --muted: #9ba6a1;
+    --line: #2d3531;
+    --accent: #5ccca0;
+  }
+}
+
+/* ---------- Grundlagen ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 0 1.5rem 3rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* ---------- Kopfbereich ---------- */
+header {
+  padding: 4rem 0 1rem;
+  border-bottom: 3px solid var(--accent);
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2.25rem, 7vw, 3.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+}
+
+nav a {
+  padding: 0.25rem 0;
+  color: var(--text);
+  font-size: 0.95rem;
+  text-decoration-color: transparent;
+}
+
+nav a:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
+/* ---------- Abschnitte ---------- */
+section {
+  padding: 2.5rem 0;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 1rem;
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+p {
+  margin: 0 0 1rem;
+  max-width: 65ch;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Breite Bildschirme: Überschrift links, Inhalt rechts */
+@media (min-width: 48rem) {
+  section {
+    display: grid;
+    grid-template-columns: 14rem 1fr;
+    column-gap: 2.5rem;
+    align-content: start;
+  }
+
+  section > * {
+    grid-column: 2;
+  }
+
+  section > h2 {
+    grid-column: 1;
+    grid-row: 1 / span 10;
+    align-self: start;
+  }
+}
+
+/* ---------- Projekte und Links ---------- */
+#projects li,
+#link-register li {
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--line);
+}
+
+#projects li:first-child,
+#link-register li:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* ---------- Sprachen und Programme ---------- */
+#languages ul,
+#programming-languages ul,
+#tools ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+#languages li,
+#programming-languages li,
+#tools li {
+  padding: 0.2rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+em {
+  font-style: normal;
+}
+
+/* ---------- Fußbereich ---------- */
+footer {
+  color: var(--muted);
+}
+
+footer section {
+  border-bottom: 0;
+}
+
+footer h2 {
+  color: var(--text);
+}
+
+/* ---------- Weniger Bewegung ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

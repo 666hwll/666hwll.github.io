@@ -1,0 +1,72 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --text: #1d2321;
+  --muted: #5c6662;
+  --line: #dde3e0;
+  --accent: #0b6b4b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151917;
+    --text: #e3e8e5;
+    --muted: #9ba6a1;
+    --line: #2d3531;
+    --accent: #5ccca0;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 0 1.5rem 3rem;
+  background: var(--bg);
+  color: var(--text);
+  font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--accent); text-underline-offset: 0.2em; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+header { padding: 3rem 0 1rem; border-bottom: 3px solid var(--accent); }
+h1 { margin: 0 0 1rem; font-size: 2.75rem; line-height: 1.1; }
+nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+nav a { color: var(--text); text-decoration: none; }
+nav a:hover { color: var(--accent); text-decoration: underline; }
+#status { color: var(--muted); }
+#links { margin: 0 0 2rem; padding: 0; list-style: none; }
+
+/* drei Spalten: Name, Link, Beschreibung */
+#links li {
+  display: grid;
+  grid-template-columns: 14rem minmax(0, 1fr) minmax(0, 1.3fr);
+  gap: 0.25rem 1.5rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.name { overflow-wrap: anywhere; font-weight: 600; }
+.url {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--muted);
+}
+.desc { visibility: hidden; }
+#links li:hover .desc,
+#links li:focus-within .desc { visibility: visible; }
+
+button {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Handy und Touch: kein Hover, also immer anzeigen */
+@media (max-width: 48rem) {
+  #links li { grid-template-columns: minmax(0, 1fr); }
+}
+@media (hover: none) {
+  .desc { visibility: visible; }
+}

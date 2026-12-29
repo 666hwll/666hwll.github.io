@@ -1,0 +1,622 @@
+[
+  {
+    "url": "https://validator.w3.org/nu/",
+    "name": "validator.w3.org: nu",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://leetcode.com",
+    "name": "leetcode.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://automatetheboringstuff.com",
+    "name": "automatetheboringstuff.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.onlinegdb.com",
+    "name": "onlinegdb.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://python.land/virtual-environments/virtualenv",
+    "name": "python.land: virtualenv",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.tutorialspoint.com/c_standard_library/math_h.htm",
+    "name": "tutorialspoint.com: math h",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.html-seminar.de/web-apps-erstellen.htm",
+    "name": "html-seminar.de: web apps erstellen",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://mukulrathi.com/create-your-own-programming-language/llvm-ir-cpp-api-tutorial/",
+    "name": "mukulrathi.com: llvm ir cpp api tutorial",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://docs.python.org/3/library/compileall.html#module-compileall",
+    "name": "docs.python.org: compileall",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.learncpp.com/",
+    "name": "learncpp.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://goodfirstissue.dev/",
+    "name": "goodfirstissue.dev",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://en.cppreference.com/w/",
+    "name": "en.cppreference.com: w",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://beej.us/guide/bgnet/",
+    "name": "beej.us: bgnet",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://fpgatutorial.com",
+    "name": "fpgatutorial.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://labex.io/linuxjourney",
+    "name": "labex.io: linuxjourney",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://git-scm.com/book/ms/v2/Git-on-the-Server-The-Protocols",
+    "name": "git-scm.com: Git on the Server The Protocols",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://codeberg.org/nobody/LocalCDN/src/branch/main/resources",
+    "name": "codeberg.org: resources",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.101computing.net/cpu-design-using-logic-gates/",
+    "name": "101computing.net: cpu design using logic gates",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://support.arm.com/documentation/ka006070/1-0/",
+    "name": "support.arm.com: 1 0",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://en.cppreference.com/cpp/language/ub",
+    "name": "en.cppreference.com: ub",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.geeksforgeeks.org/cpp/undefined-behavior-c-cpp/",
+    "name": "geeksforgeeks.org: undefined behavior c cpp",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://blog.regehr.org/archives/213",
+    "name": "blog.regehr.org: 213",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.think-cell.com/en/career/devblog/cpp-needs-undefined-behavior-but-maybe-less",
+    "name": "think-cell.com: cpp needs undefined behavior but maybe l",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.cl.cam.ac.uk/~nk480/C1819/lecture10.pdf",
+    "name": "cl.cam.ac.uk: lecture10",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://devblogs.microsoft.com/oldnewthing/20240802-00/?p=110091",
+    "name": "devblogs.microsoft.com: 20240802 00",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list",
+    "name": "stackoverflow.com: the definitive c book guide and list",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://stackoverflow.com/questions/2397984/undefined-unspecified-and-implementation-defined-behavior",
+    "name": "stackoverflow.com: undefined unspecified and implementation",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://tejassuds.com/blog/ai-cannot-forget",
+    "name": "tejassuds.com: ai cannot forget",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://ftdichip.com/wp-content/uploads/2024/11/DS_FT4222H.pdf",
+    "name": "ftdichip.com: DS FT4222H",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://arena.ai/c/019f65f9-2922-70bf-8d3c-76ebd634b0bc",
+    "name": "arena.ai: 019f65f9 2922 70bf 8d3c 76ebd634b0bc",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://codeberg.org",
+    "name": "codeberg.org",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.ayush.digital/blog/the-memory-heist",
+    "name": "ayush.digital: the memory heist",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://stackoverflow.com/questions/25201131/writing-csv-files-from-c",
+    "name": "stackoverflow.com: writing csv files from c",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.geeksforgeeks.org/cpp/multimap-associative-containers-the-c-standard-template-library-stl/",
+    "name": "geeksforgeeks.org: multimap associative containers the c st",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.next.gr/circuits/oscillator/simple-metronome-using-transistor-c40892",
+    "name": "next.gr: simple metronome using transistor c40892",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://jlcpcb.com/capabilities/pcb-capabilities",
+    "name": "jlcpcb.com: pcb capabilities",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator",
+    "name": "jlcpcb.com: user guide to the jlcpcb impedance calcu",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.digikey.de/de/product-highlight/d/digikey-standard/pcb-ruler",
+    "name": "digikey.de: pcb ruler",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.digikey.at/de/products/detail/bel-power-solutions/SDI200G-56-U-P51/11200755?s=N4IgTCBcDaIIwAYwFoDKARAkmBCDiyArAGzICqyACoXMgHLogC6AvkA",
+    "name": "digikey.at: 11200755",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.digikey.at/de/products/detail/samtec-inc/FFSD-13-D-06-00-01-N/3190987",
+    "name": "digikey.at: 3190987",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://htmlcheatsheet.com/",
+    "name": "htmlcheatsheet.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://gto76.github.io/python-cheatsheet/",
+    "name": "gto76.github.io: python cheatsheet",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://wiby.me",
+    "name": "wiby.me",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/windows/win32/learnwin32/learn-to-program-for-windows",
+    "name": "learn.microsoft.com: learn to program for windows",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://inc0x0.com/tcp-ip-packets-introduction/tcp-ip-packets-3-manually-create-and-send-raw-tcp-ip-packets/",
+    "name": "inc0x0.com: tcp ip packets 3 manually create and sen",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://pages.cloudflare.com",
+    "name": "pages.cloudflare.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://command-not-found.com",
+    "name": "command-not-found.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://archive.org",
+    "name": "archive.org",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://alternativeto.net",
+    "name": "alternativeto.net",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.rapidtables.com/convert/number/binary-to-decimal.html?x=101110",
+    "name": "rapidtables.com: binary to decimal",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://haveibeenpwned.com",
+    "name": "haveibeenpwned.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.wolframalpha.com",
+    "name": "wolframalpha.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://repair.wiki/w/Main_Page#gsc.tab=0",
+    "name": "repair.wiki: Main Page",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://wiki.rossmanngroup.com/wiki/Main_Page",
+    "name": "wiki.rossmanngroup.com: Main Page",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.falstad.com/circuit/circuitjs.html",
+    "name": "falstad.com: circuitjs",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.asciihex.com",
+    "name": "asciihex.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://verifymail.io/domain/google.com",
+    "name": "verifymail.io: google",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://backgroundchecks.org/justdeleteme/",
+    "name": "backgroundchecks.org: justdeleteme",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.bankrupttrump.org",
+    "name": "bankrupttrump.org",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://european-alternatives.eu/de/kategorien",
+    "name": "european-alternatives.eu: kategorien",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://elektrotechnik-rechner.at",
+    "name": "elektrotechnik-rechner.at",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.elektronik-kompendium.de",
+    "name": "elektronik-kompendium.de",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.tutorialspoint.com/ansible/index.htm",
+    "name": "tutorialspoint.com: index",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://vercel.com",
+    "name": "vercel.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://pwnagotchi.ai",
+    "name": "pwnagotchi.ai",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://pine64.org/devices/",
+    "name": "pine64.org: devices",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://ios.cfw.guide",
+    "name": "ios.cfw.guide",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://ollama.com/search",
+    "name": "ollama.com: search",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://forum.puppylinux.com/puppy-linux-collection",
+    "name": "forum.puppylinux.com: puppy linux collection",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.geogebra.org/download",
+    "name": "geogebra.org: download",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://keepassxc.org/docs/",
+    "name": "keepassxc.org: docs",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.proxmox.com/de/",
+    "name": "proxmox.com: de",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.openpgp.org/",
+    "name": "openpgp.org",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.veracrypt.fr/en/Beginner%27s%20Tutorial.html",
+    "name": "veracrypt.fr: Beginner's Tutorial",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html",
+    "name": "analog.com: ltspice simulator",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.gethomebank.org/en/index.php",
+    "name": "gethomebank.org: index",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://foldingathome.org",
+    "name": "foldingathome.org",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.pfuisi.at/dashboard?module_not_found=1&error_code=PFM404-4519B6D418&missing_module=PF_profile&missing_slug=profile&context=overlay",
+    "name": "pfuisi.at: dashboard",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://foundation.mozilla.org/en/privacynotincluded/",
+    "name": "foundation.mozilla.org: privacynotincluded",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://verdant.net",
+    "name": "verdant.net",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.techlore.tech/resources",
+    "name": "techlore.tech: resources",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.explainingcomputers.com",
+    "name": "explainingcomputers.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://motherfuckingwebsite.com/",
+    "name": "motherfuckingwebsite.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://hagensieker.com/2023/12/27/using-a-computer-with-no-internet-connection/",
+    "name": "hagensieker.com: using a computer with no internet connec",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.analog.com/en/resources/media-center/videos/series/ltspice-getting-started-tutorial.html",
+    "name": "analog.com: ltspice getting started tutorial",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://wiki.futo.org/wiki/Introduction_to_a_Self_Managed_Life:_a_13_hour_%26_28_minute_presentation_by_FUTO_software",
+    "name": "wiki.futo.org: Introduction to a Self Managed Life: a 1",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://smarthomeyourself.de",
+    "name": "smarthomeyourself.de",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://3ds.hacks.guide/checking-for-cfw.html",
+    "name": "3ds.hacks.guide: checking for cfw",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.schilderhaus.at/verkehrsschilder.htm",
+    "name": "schilderhaus.at: verkehrsschilder",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.russlandjournal.de/russisch-lernen/russisches-alphabet/",
+    "name": "russlandjournal.de: russisches alphabet",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.topgear.com",
+    "name": "topgear.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://aufgabenpool.at/srdp_lfs/index.php?id=en",
+    "name": "aufgabenpool.at: index",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://spectrum.ieee.org",
+    "name": "spectrum.ieee.org",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.404media.co",
+    "name": "404media.co",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.gutenberg.org",
+    "name": "gutenberg.org",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://ocw.mit.edu",
+    "name": "ocw.mit.edu",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://de.khanacademy.org/profile/me/courses",
+    "name": "de.khanacademy.org: courses",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.learn-c.org/de/",
+    "name": "learn-c.org: de",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://theapplewiki.com/wiki/Main_Page#tabber-Developer",
+    "name": "theapplewiki.com: Main Page",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://cplusplus.com/reference/",
+    "name": "cplusplus.com: reference",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.w3schools.com/cpp/cpp_ref_reference.asp",
+    "name": "w3schools.com: cpp ref reference",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://man7.org/linux/man-pages/man3/ncurses.3x.html",
+    "name": "man7.org: ncurses.3x",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://docs.python.org/3/",
+    "name": "docs.python.org: 3",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://exercism.org",
+    "name": "exercism.org",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://blog.habets.se/2026/05/Everything-in-C-is-undefined-behavior.html",
+    "name": "blog.habets.se: Everything in C is undefined behavior",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://docs.arduino.cc/learn/communication/can/",
+    "name": "docs.arduino.cc: can",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.xanthium.in/serial-port-communication-with-microcontroller-programming-using-win32-win64-native-api",
+    "name": "xanthium.in: serial port communication with microcont",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://archive.org/details/unixforpeoplemod00birn/page/n8/mode/1up",
+    "name": "archive.org: 1up",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.boost.org",
+    "name": "boost.org",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.nasm.us/",
+    "name": "nasm.us",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://flatassembler.net/",
+    "name": "flatassembler.net",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.menuetos.net/",
+    "name": "menuetos.net",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://kolibrios.org/en/",
+    "name": "kolibrios.org: en",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.freertos.org/Documentation/03-Libraries/03-FreeRTOS-core/01-Introduction",
+    "name": "freertos.org: 01 Introduction",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.linuxfromscratch.org",
+    "name": "linuxfromscratch.org",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://maketecheasier.com/speed-up-compile-times-gentoo/",
+    "name": "maketecheasier.com: speed up compile times gentoo",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.npopov.com/2012/06/15/The-true-power-of-regular-expressions.html",
+    "name": "npopov.com: The true power of regular expressions",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://wiki.gentoo.org/wiki/Creating_an_ebuild_repository",
+    "name": "wiki.gentoo.org: Creating an ebuild repository",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://stackabuse.com",
+    "name": "stackabuse.com",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://education.ti.com/en/select-country/ti-nspirecxcas_ss_multi",
+    "name": "education.ti.com: ti nspirecxcas ss multi",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://edtech.ti.com/de/user/login",
+    "name": "edtech.ti.com: login",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://nspireconnect.ti.com/nsc/invalid-platform",
+    "name": "nspireconnect.ti.com: invalid platform",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://edupay.bildung.at/portal/Account/Login",
+    "name": "edupay.bildung.at: Login",
+    "beschreibung": ""
+  },
+  {
+    "url": "https://www.inter-tech.de/produktdetails-220/GT-300_RGB_EN.html",
+    "name": "inter-tech.de: GT 300 RGB EN",
+    "beschreibung": ""
+  }
+]
